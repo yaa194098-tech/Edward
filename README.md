@@ -10,7 +10,7 @@
 - ServiceNow remediation workflows and POA&M reporting
 - Windows, macOS and hybrid cloud security
 
-## Copilot Cert Readiness & Hardening (updated every Thursday) - week of 11/30/2026
+## Copilot Cert Readiness & Hardening (updated every Thursday) - week of 12/03/2026
 
 **Cert readiness (evidence-based)**
 - AB-900: **27.9%** (14.5 / 53 skills; scored 11/25/2026)
