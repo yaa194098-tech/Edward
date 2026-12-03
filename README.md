@@ -10,27 +10,28 @@
 - ServiceNow remediation workflows and POA&M reporting
 - Windows, macOS and hybrid cloud security
 
-## Copilot Cert Readiness & Hardening (updated every Friday) - week of 11/30/2026
+## Copilot Cert Readiness & Hardening (updated every Thursday) - week of 11/30/2026
 
 **Cert readiness (evidence-based)**
 - AB-900: **27.9%** (14.5 / 53 skills; scored 11/25/2026)
 - AB-650: measured after AB-900 is passed
 
-**Latest automated check (11/30/2026): 97% - 58 of 60 checks passed.** Closing the last two items to reach 100%.
+**Latest automated checks (12/03/2026): all 6 phases at 100%.** Laptop and home network: 61 of 61 checks passed (up from 97%, 58 of 60, on 11/30). Mobile phone: 10 of 10 checks passed.
 
 **Layered hardening progress** - each layer follows a public guide (click to open); a script I wrote checks it and reports only what fails.
 
 | Phase | Public guide used (click to open) | How it's checked | Status |
 |---|---|---|---|
-| 1. Laptop hardware | [Device Encryption in Windows (Microsoft)](https://support.microsoft.com/en-us/windows/security/encryption/device-encryption-in-windows) / [Device Security in the Windows Security App (Microsoft)](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app) | My check script, Mon & Fri | 14/15 passed (11/30) |
-| 2. Laptop software | [Secure Your Home Network with Windows (Microsoft)](https://www.microsoft.com/en-us/windows/learning-center/securing-your-home-network-windows) / [Protect Your Personal Information From Hackers and Scammers (FTC)](https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers) | Same script + software inventory | 11/12 passed (11/30); the 21 items from the 11/27 run were fixed |
-| 3. Home network | [How To Secure Your Home Wi-Fi Network (FTC)](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network) / [Be safer over wireless connections (Microsoft)](https://support.microsoft.com/en-us/windows/security/be-safer-over-wireless-connections) / [Best Practices for Securing Your Home Network (NSA)](https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICES_FOR_SECURING_YOUR_HOME_NETWORK.PDF) | Script checks connection and encrypted DNS; router checked by hand | 14/14 automated checks passed (11/30); router settings in progress |
-| 4. Browser | [Windows Security Baselines (Microsoft Learn)](https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines) | My check script | 14/14 passed (11/30) |
-| 5. Copilot configuration | [Data, Privacy, and Security for Microsoft Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy) / [Security for Microsoft Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/microsoft-365/copilot/security-microsoft-copilot) | My hardening playbook v1.1 (checked 11/24/2026) | 5/5 automated checks passed (11/30); playbook 30.8% (4 of 13 controls, 11/24) |
+| 1. Laptop hardware | [Device Encryption in Windows (Microsoft)](https://support.microsoft.com/en-us/windows/security/encryption/device-encryption-in-windows) / [Device Security in the Windows Security App (Microsoft)](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app) | My check script | 16/16 passed (12/03) |
+| 2. Laptop software | [Secure Your Home Network with Windows (Microsoft)](https://www.microsoft.com/en-us/windows/learning-center/securing-your-home-network-windows) / [Protect Your Personal Information From Hackers and Scammers (FTC)](https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers) | Same script + software inventory | 11/11 passed (12/03) |
+| 3. Home network | [How To Secure Your Home Wi-Fi Network (FTC)](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network) / [Be safer over wireless connections (Microsoft)](https://support.microsoft.com/en-us/windows/security/be-safer-over-wireless-connections) / [Best Practices for Securing Your Home Network (NSA)](https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICES_FOR_SECURING_YOUR_HOME_NETWORK.PDF) | Script checks connection and encrypted DNS; router checked by hand | 14/14 automated checks passed (12/03); router hardened by hand: public hotspot off, WPS, UPnP and port forwarding off, WPA3 security |
+| 4. Browser | [Windows Security Baselines (Microsoft Learn)](https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines) | My check script | 14/14 passed (12/03); every extension reviewed and approved |
+| 5. Copilot configuration | [Data, Privacy, and Security for Microsoft Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy) / [Security for Microsoft Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/microsoft-365/copilot/security-microsoft-copilot) | My hardening playbook v1.1 (checked 11/24/2026) | 6/6 automated checks passed (12/03); playbook 30.8% (4 of 13 controls, 11/24) |
+| 6. Mobile phone | Device security settings checked against my own 10-control checklist | My phone check script, run twice; both runs must match | 10/10 passed (12/03); developer access turned off after each check |
 
 **Shadow AI:** an automated twice-weekly review of AI apps and app access to my accounts. I approve every fix before it is made.
 
-**This week's lesson:** Windows Controlled folder access blocked my own script from writing to a protected folder. I kept the protection on and moved the output instead, rather than weakening the control.
+**This week's lesson:** My check flagged browser extensions I had never reviewed. Now only extensions I chose remain, and every script I run is fingerprinted so any change is flagged before it runs.
 
 *Method: a phase counts as complete only with dated evidence.*
 
