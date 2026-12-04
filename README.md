@@ -35,6 +35,30 @@
 
 *Method: a phase counts as complete only with dated evidence.*
 
+## Claude Cert Readiness & Hardening (updated every Thursday) - week of 12/04/2026
+
+**Cert readiness (evidence-based)**
+- Claude Certified Architect - Foundations: **22.6%** (7.0 / 30 task statements; scored 11/21/2026)
+
+**Latest mirror checks (12/04/2026): 5 of 6 mirror tests passed, both runs matching.** The last test is waiting on dated evidence.
+
+**Layered hardening progress** - Claude mirrors each layer from the same public guide (click to open) and reports only from dated results of my own checks.
+
+| Phase | Public guide used (click to open) | How it's checked | Status |
+|---|---|---|---|
+| 1. Laptop hardware | [Device Encryption in Windows (Microsoft)](https://support.microsoft.com/en-us/windows/security/encryption/device-encryption-in-windows) / [Device Security in the Windows Security App (Microsoft)](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app) | Claude reads my dated check results and must reproduce the score | 16/16 reported (12/04); Claude confirmation in test |
+| 2. Laptop software | [Secure Your Home Network with Windows (Microsoft)](https://www.microsoft.com/en-us/windows/learning-center/securing-your-home-network-windows) / [Protect Your Personal Information From Hackers and Scammers (FTC)](https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers) | Same method | 11/11 reported (12/04); Claude confirmation in test |
+| 3. Home network | [How To Secure Your Home Wi-Fi Network (FTC)](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network) / [Be safer over wireless connections (Microsoft)](https://support.microsoft.com/en-us/windows/security/be-safer-over-wireless-connections) / [Best Practices for Securing Your Home Network (NSA)](https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICES_FOR_SECURING_YOUR_HOME_NETWORK.PDF) | Same method; router and Wi-Fi checked by hand | 14/14 reported (12/04); router and Wi-Fi hardened by hand |
+| 4. Browser | [Windows Security Baselines (Microsoft Learn)](https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines) | Same method | 14/14 reported (12/04); Claude confirmation in test |
+| 5. Claude configuration | [How Anthropic protects the personal data of Claude users (Anthropic)](https://privacy.claude.com/en/articles/10458704-how-does-anthropic-protect-the-personal-data-of-claude-users) / [Model improvement privacy settings (Anthropic)](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings) | My Claude lockdown tracker (scored 11/21/2026) | Governance, guardrails and access controls in place; lockdown percentage being measured |
+| 6. Mobile phone | Device security settings checked against my own 10-control checklist | Same method | 10/10 reported (12/03); Claude confirmation in test |
+
+**Shadow AI:** Claude runs under the same review of AI apps and app access to my accounts. I approve every fix before it is made.
+
+**This week's lesson:** Before Claude could report a score, it had to pass its mirror tests twice. One test stayed blocked until the evidence was in place: no evidence, no pass.
+
+*Method: a phase counts as complete only with dated evidence.*
+
 ## Training in progress
 
 - Microsoft Learn badge earned: Explore how Microsoft Copilot Chat works (Oct 2026)
