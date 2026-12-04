@@ -14,7 +14,7 @@
 
 **Cert readiness (evidence-based)**
 - AB-900: **27.9%** (14.5 / 53 skills; scored 11/25/2026)
-- AB-650: measured after AB-900 is passed
+- AB-650: next exam - readiness tracking starts after I pass AB-900
 
 **Latest automated checks (12/03/2026): all 6 phases at 100%.** Laptop and home network: 61 of 61 checks passed (up from 97%, 58 of 60, on 11/30). Mobile phone: 10 of 10 checks passed.
 
