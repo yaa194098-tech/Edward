@@ -2,6 +2,15 @@
 
 25 years of experience hardening operating systems and locking down enterprise technologies, managing POA&Ms and risk matrices, and running vulnerability management under CIS, NIST and DISA STIG frameworks.
 
+## Progress at a glance (updated every Thursday) - week of 12/17/2026
+
+| AI tool | Tightening down the tool | Exam readiness |
+|---|---|---|
+| **Microsoft Copilot** | 30.8% (4 of 13 security controls verified, 11/24/2026) | 27.9% (14.5 of 53 AB-900 exam skills, 11/25/2026) |
+| **Claude** | 88.0% (22 of 25 security controls verified, 12/15/2026) | 27.3% (8.5 of 30 exam tasks, 12/17/2026) |
+
+*Tightening down the tool: the share of my security and privacy controls for that tool that are verified locked. Exam readiness: the share of the exam's topics I have hands-on evidence for. It is not a predicted exam score.*
+
 ## Core skills
 
 - Active Directory and Group Policy (GPO) hardening
