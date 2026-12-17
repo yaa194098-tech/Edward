@@ -6,7 +6,7 @@
 
 | AI tool | Tightening down the tool | Exam readiness |
 |---|---|---|
-| **Microsoft Copilot** | 30.8% (4 of 13 security controls done, 11/24/2026) | 27.9% (14.5 of 53 AB-900 exam skills, 11/25/2026) |
+| **Microsoft Copilot** | 30.8% (4 of 13 security controls done, 11/24/2026) | 27.9% weighted by exam area (14.5 of 53 points, 11/25/2026) |
 | **Claude** | 88.0% (22 of 25 security controls verified, 12/15/2026) | 27.3% weighted by exam domain (8.5 of 30 points, 12/17/2026) |
 
 *Tightening down the tool: the share of my security and privacy controls for that tool that are completed. Exam readiness: the share of the exam's topics I have hands-on evidence for. It is not a predicted exam score.*
@@ -22,10 +22,10 @@
 ## Copilot Cert Readiness & Hardening (updated every Thursday) - week of 12/17/2026
 
 **Cert readiness (evidence-based)**
-- AB-900: **27.9%** (14.5 / 53 skills; scored 11/25/2026)
+- AB-900: **27.9%** weighted by exam area (14.5 of 53 points; scored 11/25/2026)
 - AB-650: next exam - readiness tracking starts after I pass AB-900
 
-**Latest automated checks (12/15/2026): all 6 phases at 100%.** Laptop and home network: 61 of 61 checks passed. Mobile phone: 10 of 10 checks met (12/11/2026; 9 passed, 1 documented exception with owner approval and a review date).
+**Latest automated checks: 5 of 6 phases rechecked on 12/15/2026, all at 100%.** Laptop and home network: 61 of 61 checks passed. Mobile phone: last passed on 12/11/2026, 10 of 10 checks met (9 passed, 1 documented exception).
 
 **Layered hardening progress** - each layer follows a public guide (click to open); a script I wrote checks it and reports only what fails.
 
